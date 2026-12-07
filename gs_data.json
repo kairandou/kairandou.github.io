@@ -17,7 +17,7 @@
     "Large Language Model"
   ],
   "email_domain": "@cmu.edu",
-  "citedby": 223,
+  "citedby": 236,
   "publications": {
     "tWcg0ZsAAAAJ:u-x6o8ySG0sC": {
       "container_type": "Publication",
@@ -29,7 +29,7 @@
       },
       "filled": false,
       "author_pub_id": "tWcg0ZsAAAAJ:u-x6o8ySG0sC",
-      "num_citations": 180,
+      "num_citations": 193,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6590833383713825866,16718594066122674605",
       "cites_id": [
         "6590833383713825866",
@@ -97,14 +97,14 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 223,
+  "citedby5y": 236,
   "hindex": 3,
   "hindex5y": 3,
   "i10index": 3,
   "i10index5y": 3,
   "cites_per_year": {
     "2025": 35,
-    "2026": 188
+    "2026": 201
   },
-  "updated": "2026-12-02T05:10:59Z"
+  "updated": "2026-12-07T21:09:28Z"
 }
